@@ -1,0 +1,7 @@
+[theme]
+base = "dark"
+primaryColor = "#6366F1"           # Vibrant indigo
+backgroundColor = "#0F172A"        # Deep slate
+secondaryBackgroundColor = "#1E293B" # Slightly lighter slate for contrast
+textColor = "#F1F5F9"
+font = "poppins"

@@ -1,0 +1,9 @@
+streamlit
+requests
+pandas
+numpy
+plotly
+pydeck
+torch
+scikit-learn
+joblib

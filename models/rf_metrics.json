@@ -1,0 +1,20 @@
+{
+  "clf_accuracy": 0.9242,
+  "clf_macro_f1": 0.9038,
+  "reg_r2": 0.9795,
+  "feature_importances": {
+    "rel_elev_mean": 0.3209,
+    "flow_cells": 0.1367,
+    "log_flow_acc": 0.1218,
+    "rel_elev_center": 0.1187,
+    "slope_deg": 0.0991,
+    "local_relief": 0.0515,
+    "neigh_elev_std": 0.0375,
+    "elev": 0.031,
+    "hillshade": 0.0273,
+    "dist_center_norm": 0.0206,
+    "aspect_sin": 0.0133,
+    "aspect_cos": 0.013,
+    "sink_flag": 0.0085
+  }
+}
